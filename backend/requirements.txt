@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+Flask-Bcrypt
+Flask-CORS
+Flask-JWT-Extended
+Flask-Caching
+Flask-Mail
+celery
+redis
